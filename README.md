@@ -88,23 +88,6 @@ open_to:
 
 <br/>
 
-## 🚀 Featured Projects
-
-<details open>
-<summary><b>🔤 Error Translator</b></summary>
-<br/>
-
-Flask-based web application that converts complex programming errors into simple, human-readable explanations — complete with causes and fixes. Supports 15+ error types with intelligent mapping and structured response generation, backed by local AI inference via Ollama for context-aware explanations.
-
-| Aspect | Detail |
-|---|---|
-| **Stack** | Flask, Ollama, SQLite, Redis |
-| **Scale** | 15+ supported error types |
-| **Performance** | Redis caching for optimized response times |
-| **Security** | Structured input sanitization, persistent local storage |
-| **Impact** | Simplifies debugging for developers of all skill levels |
-| **Repository** | [github.com/saricachoudhari34/error-translator](https://github.com/saricachoudhari34) |
-
 </details>
 
 <details>
@@ -151,23 +134,12 @@ Web application delivering personalized motivational quotes on an automated sche
 
 | Recognition | Details |
 |---|---|
-| 🧩 185+ DSA Problems Solved | Consistent problem-solving practice on LeetCode |
+| 🧩 230+ DSA Problems Solved | Consistent problem-solving practice on LeetCode |
 | 🏅 Top 40 Teams — Smart India Hackathon (SIH) | National-level hackathon recognition |
 
 </div>
 
 <br/>
-
-## 📜 Certifications
-
-<div align="center">
-
-**Data Science & Programming**
-
-![Prodigy](https://img.shields.io/badge/Prodigy%20InfoTech-Data%20Science%20Internship-6A0DAD?style=flat-square)
-![Forage](https://img.shields.io/badge/Forage-Midas%20Spring%20Boot-4B0082?style=flat-square)
-
-</div>
 
 <br/>
 
@@ -176,9 +148,6 @@ Web application delivering personalized motivational quotes on an automated sche
 <div align="center">
 
 <a href="https://leetcode.com/your-leetcode"><img src="https://img.shields.io/badge/LeetCode-185%2B%20Solved-8A2BE2?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
-<a href="#"><img src="https://img.shields.io/badge/GeeksforGeeks-6A0DAD?style=for-the-badge&logo=geeksforgeeks&logoColor=white"/></a>
-<a href="#"><img src="https://img.shields.io/badge/HackerRank-4B0082?style=for-the-badge&logo=hackerrank&logoColor=white"/></a>
-<a href="#"><img src="https://img.shields.io/badge/CodeChef-2E0854?style=for-the-badge&logo=codechef&logoColor=white"/></a>
 
 </div>
 
@@ -236,9 +205,6 @@ learning:
 building:
   - Roommate Expense Splitter (React + Flask + SQLite)
   - Debt-minimization algorithms for shared expense tracking
-exploring:
-  - On-device ML for passive safety applications
-  - Applied cryptography (RSA, Diffie-Hellman, cipher systems)
 open_to:
   - Software Engineering Internships
   - AI/ML Collaboration Projects
