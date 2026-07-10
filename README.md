@@ -147,7 +147,7 @@ Web application delivering personalized motivational quotes on an automated sche
 
 <div align="center">
 
-<a href="https://leetcode.com/your-leetcode"><img src="https://img.shields.io/badge/LeetCode-185%2B%20Solved-8A2BE2?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
+<a href="https://leetcode.com/your-leetcode"><img src="https://img.shields.io/badge/LeetCode-230%2B%20Solved-8A2BE2?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
 
 </div>
 
@@ -166,35 +166,8 @@ Web application delivering personalized motivational quotes on an automated sche
 
 <br/>
 
-## 🏆 GitHub Trophies
 
-<div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=saricachoudhari34&theme=radical&no-frame=true&row=1&column=7&margin-w=8" />
-
-</div>
-
-<br/>
-
-## 📈 Contribution Activity
-
-<div align="center">
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=saricachoudhari34&theme=redical&hide_border=true&bg_color=0D0221&color=A020F0&line=8A2BE2&point=ffffff" width="100%"/>
-
-</div>
-
-<br/>
-
-## 🐍 Contribution Snake
-
-<div align="center">
-
-<img src="https://raw.githubusercontent.com/saricachoudhari34/saricachoudhari34/output/github-contribution-grid-snake-dark.svg" width="100%"/>
-
-</div>
-
-<br/>
 
 ## 🎯 Current Focus
 
