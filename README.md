@@ -1,208 +1,73 @@
-<div align="center">
+# Hi, I'm Sarica Choudhari 👋
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a0dad,50:4b0082,100:8a2be2&height=220&section=header&text=Sarica%20Choudhari&fontSize=42&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%26%20Full-Stack%20Developer&descAlignY=55&descAlign=50" width="100%"/>
+### 💻 Final-Year Computer Engineering Student | Backend & Full-Stack Developer | Problem Solver
 
-<a href="https://git.io/typing-svg">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=24&duration=3000&pause=800&color=A020F0&center=true&vCenter=true&width=600&lines=Computer+Engineering+Student;AI+%2B+Full-Stack+Developer;Building+Intelligent+Systems;290%2B+DSA+Problems+Solved" alt="Typing SVG" />
-</a>
+I'm a software developer passionate about building scalable backend architectures, real-time web applications, and practical AI-powered tools. Currently pursuing my B.E. in Computer Engineering (2027), I enjoy turning complex logic into reliable, production-ready systems and sharpening my algorithmic thinking through competitive problem-solving.
 
-<br/>
+---
 
-![CGPA](https://img.shields.io/badge/CGPA-9.43%2F10-8A2BE2?style=for-the-badge&logo=googlescholar&logoColor=white)
-![Location](https://img.shields.io/badge/Location-Pune%2C%20India-6A0DAD?style=for-the-badge&logo=googlemaps&logoColor=white)
+## 🚀 What I Do
 
-<br/>
+* ⚙️ **Backend Development:** Designing and building RESTful APIs, WebSocket services, and multi-service architectures using Python (FastAPI, Flask) and Node.js (Express).
+* 🤖 **AI & Data Applications:** Integrating LLMs (Gemini API) with deterministic guardrails, alongside data preprocessing and predictive modeling using Python's data stack.
+* 🌐 **Full-Stack Web Development:** Creating responsive, user-focused interfaces with React.js, TypeScript, HTML5, and CSS3.
+* 🧠 **Problem Solving:** Regularly practicing Data Structures & Algorithms, having solved **360+ problems on LeetCode**.
+* 🏆 **Hackathons & Collaboration:** Building under pressure as a **Smart India Hackathon (SIH) Top 40** team finalist.
 
-<a href="https://www.linkedin.com/in/your-linkedin"><img src="https://img.shields.io/badge/LinkedIn-4B0082?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:saricachoudhari@gmail.com"><img src="https://img.shields.io/badge/Email-6A0DAD?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/saricachoudhari34"><img src="https://img.shields.io/badge/GitHub-2E0854?style=for-the-badge&logo=github&logoColor=white"/></a>
-<a href="https://leetcode.com/your-leetcode"><img src="https://img.shields.io/badge/LeetCode-8A2BE2?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
-
-<br/><br/>
-
-![Profile Views](https://komarev.com/ghpvc/?username=saricachoudhari34&color=8a2be2&style=for-the-badge&label=PROFILE+VIEWS)
-![Followers](https://img.shields.io/github/followers/saricachoudhari34?style=for-the-badge&color=6a0dad&label=FOLLOWERS&labelColor=2E0854)
-![Stars](https://img.shields.io/github/stars/saricachoudhari34?style=for-the-badge&color=4b0082&label=STARS&labelColor=2E0854)
-
-</div>
-
-<br/>
-
-## 🪐 About Me
-
-```yaml
-role: "Computer Engineering Student (3rd Year) | AI & Full-Stack Developer"
-education: "B.E. Computer Engineering — Ajeenkya D.Y. Patil School of Engineering, Pune"
-cgpa: "9.43 / 10"
-timeline: "2023 — Present"
-focus:
-  - Building AI-integrated backend systems with Flask + Ollama
-  - Designing clean, glassmorphic, pastel-driven UI/UX
-  - Solving DSA problems and strengthening core CS fundamentals
-mindset: "Product-first engineering — shipping systems that are functional, elegant, and scalable"
-open_to:
-  - Software Engineering Internships
-  - AI/ML Engineering Roles
-  - Full-Stack Development Collaborations
-  - Open Source Contributions
-```
-
-<br/>
+---
 
 ## 🛠️ Tech Stack
 
-<div align="center">
-
-**Languages**
-
-![Skills](https://skillicons.dev/icons?i=py,java,cpp,js&theme=dark)
-
-**Frontend**
-
-![Skills](https://skillicons.dev/icons?i=html,css,js,react&theme=dark)
-
-**Backend & Databases**
-
-![Skills](https://skillicons.dev/icons?i=flask,nodejs,mysql,sqlite,redis&theme=dark)
-
-**Cloud, DevOps & Tooling**
-
-![Skills](https://skillicons.dev/icons?i=git,github,vscode,postman,linux&theme=dark)
-
-</div>
-
-<br/>
-
-## 🧠 AI / ML Expertise
-
-<div align="center">
-
-| Domain | Proficiency | Details |
-|---|:---:|---|
-| Local LLM Inference | ⭐⭐⭐⭐ | Ollama-based context-aware response generation |
-| Data Science | ⭐⭐⭐⭐ | Pandas, NumPy, Scikit-learn for EDA & modeling |
-| Recommendation Systems | ⭐⭐⭐☆ | Preference-based outfit & content recommendation logic |
-| NLP & Chatbots | ⭐⭐⭐☆ | Conversational response systems for user support apps |
-
-</div>
-
-<br/>
-
-</details>
-
-<details>
-<summary><b>👗 Closet — AI Outfit Recommender</b></summary>
-<br/>
-
-AI-powered wardrobe management system that analyzes a user's clothing data and generates outfit combinations. Includes a virtual try-on feature for digital visualization and an AI styling assistant that gives feedback based on occasion, weather, and personal preference.
-
-| Aspect | Detail |
-|---|---|
-| **Stack** | Flask, React, SQLite, Ollama, Replicate (IDM-VTON) |
-| **Scale** | Full wardrobe digitization with AI-driven pairing |
-| **Performance** | Real-time styling suggestions |
-| **Security** | User-specific data isolation |
-| **Impact** | Reduces daily outfit-decision friction with personalized AI styling |
-| **Repository** | [github.com/saricachoudhari34/closet](https://github.com/saricachoudhari34) |
-
-</details>
-
-<details>
-<summary><b>💬 MotivateMe — Daily Motivational App</b></summary>
-<br/>
-
-Web application delivering personalized motivational quotes on an automated schedule, with subscription-based hourly delivery. Includes a supportive chatbot for emotional check-ins, plus streak tracking and categorization to encourage consistent habit-building.
-
-| Aspect | Detail |
-|---|---|
-| **Stack** | React, Flask, Ollama |
-| **Scale** | Hourly automated delivery pipeline |
-| **Performance** | Lightweight subscription and scheduling engine |
-| **Security** | Session-based user state handling |
-| **Impact** | Encourages daily positive habits through consistent engagement |
-| **Repository** | [github.com/saricachoudhari34/motivateme](https://github.com/saricachoudhari34) |
-
-</details>
-
-<br/>
+| Category | Technologies |
+| :--- | :--- |
+| **Languages** | `Python` `Java` `JavaScript` `TypeScript` `C++` `SQL` |
+| **Backend & APIs** | `Node.js` `Express.js` `FastAPI` `Flask` `REST APIs` `WebSockets` |
+| **Frontend** | `React.js` `HTML5` `CSS3` |
+| **Databases** | `MySQL` `MongoDB` `SQLite` |
+| **Data & AI** | `Pandas` `NumPy` `Scikit-learn` `Matplotlib` `Gemini API` |
+| **Tools & Deployment** | `Git` `GitHub` `Docker` `Render` |
 
 ---
 
-## 🏆 Achievements
+## 📌 Featured Projects
 
-<div align="center">
+### Brevio — AI-Powered Startup Simulator
+*`React • TypeScript • Express • FastAPI • MongoDB • Docker`*
+* Built a multi-service business simulation engine featuring deterministic financial modeling, WebSocket updates, and bounded Gemini-driven competitor/customer agents with strict anti-hallucination checks.
 
-| Recognition | Details |
-|---|---|
-| 🧩 230+ DSA Problems Solved | Consistent problem-solving practice on LeetCode |
-| 🏅 Top 40 Teams — Smart India Hackathon (SIH) | National-level hackathon recognition |
-
-</div>
-
-<br/>
-
-<br/>
-
-## 💻 Coding Profiles
-
-<div align="center">
-
-<a href="https://leetcode.com/your-leetcode"><img src="https://img.shields.io/badge/LeetCode-230%2B%20Solved-8A2BE2?style=for-the-badge&logo=leetcode&logoColor=white"/></a>
-
-</div>
-
-<br/>
-
-## 📊 GitHub Analytics
-
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=saricachoudhari34&show_icons=true&theme=radical&hide_border=true&bg_color=0D0221&title_color=A020F0&icon_color=8A2BE2&text_color=c9d1d9" width="49%"/>
-<img src="https://streak-stats.demolab.com?user=saricachoudhari34&theme=radical&hide_border=true&background=0D0221&ring=A020F0&fire=8A2BE2&currStreakLabel=A020F0" width="49%"/>
-
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=saricachoudhari34&layout=compact&theme=radical&hide_border=true&bg_color=0D0221&title_color=A020F0&text_color=c9d1d9" width="49%"/>
-
-</div>
-
-<br/>
-
-
-
-
-## 🎯 Current Focus
-
-```yaml
-learning:
-  - Advanced Node.js & JavaScript (JWT auth, Socket.io, Worker Threads)
-  - Production-grade deployment practices
-building:
-  - Roommate Expense Splitter (React + Flask + SQLite)
-  - Debt-minimization algorithms for shared expense tracking
-open_to:
-  - Software Engineering Internships
-  - AI/ML Collaboration Projects
-```
-
-<br/>
-
-## 📬 Connect With Me
-
-<div align="center">
-
-<a href="mailto:saricachoudhari@gmail.com"><img src="https://img.shields.io/badge/Gmail-6A0DAD?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.linkedin.com/in/your-linkedin"><img src="https://img.shields.io/badge/LinkedIn-4B0082?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://github.com/saricachoudhari34"><img src="https://img.shields.io/badge/GitHub-2E0854?style=for-the-badge&logo=github&logoColor=white"/></a>
-
-</div>
-
-<br/>
+### AI Job Application Assistant
+*`Python • Flask • Gemini API • JavaScript`*
+* Developed an ATS-readiness and job-matching web app using TF-IDF cosine similarity, rule-based skill extraction, strict no-fabrication resume rewriting, and instant PDF/DOCX export.
 
 ---
 
-<div align="center">
+## 📊 Highlights & Milestones
 
-*"Build systems that think, design experiences that feel."*
+* 🟢 **360+ LeetCode Problems Solved**
+* 🟢 **SIH Top 40 Team Finalist**
+* 🟢 **B.E. Computer Engineering (CGPA 8.3/10)**
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6a0dad,50:4b0082,100:8a2be2&height=120&section=footer"/>
+---
 
-</div>
+## 🎯 Current Focus & Goals
+
+* Build scalable, containerized backend systems and microservices.
+* Explore applied AI engineering with reliable, verifiable LLM workflows.
+* Contribute to impactful software projects and collaborate with fellow developers.
+* Prepare for Software Engineering / Backend Developer roles for 2027.
+
+---
+
+## 🤝 Let's Connect
+
+I'm always open to collaborating on interesting backend, full-stack, or AI projects, as well as discussing software engineering opportunities.
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-blue?style=flat-square&logo=linkedin)](#)
+[![LeetCode](https://img.shields.io/badge/LeetCode-Profile-orange?style=flat-square&logo=leetcode)](#)
+[![GitHub](https://img.shields.io/badge/GitHub-Follow-black?style=flat-square&logo=github)](#)
+[![Email](https://img.shields.io/badge/Email-saricachoudhari@gmail.com-red?style=flat-square&logo=gmail)](mailto:saricachoudhari@gmail.com)
+
+*Explore my repositories below to see what I've been building!*
+```[span_0](start_span)[span_0](end_span)[span_1](start_span)[span_1](end_span)
+
+http://googleusercontent.com/lmdx_content/nPHcgMfecHEzbwBIFoVjqfDRbaEbgbUKQJRInGuJQENKusoVHJQogCMaKbfqFAWZbrjbONIUKeozAvnYzGORrJbDYvjvgcyaLXQQpuuDXXFBDQuLFncgecyDPFbMZWZYrqeo2175670
